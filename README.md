@@ -2,7 +2,7 @@
 ## política de privacidad 
 https://roberstsanchez7.github.io/IPTV-Modular/
 mejorada
-Política de Privacidad – IPTV Modular
+política de privacidad – IPTV Modular
 Última actualización: 25 de noviembre de 2026
 1. Introducción
 IPTV Modular ("la Aplicación") es un reproductor IPTV que permite a los usuarios cargar y reproducir listas IPTV proporcionadas por ellos mismos. Esta Política de Privacidad describe cómo se maneja la información dentro de la aplicación.
@@ -38,5 +38,6 @@ IPTV Modular no está dirigida a menores de 13 años y no recopila intencionalme
 Esta Política de Privacidad puede actualizarse periódicamente para reflejar cambios legales, técnicos o funcionales. La fecha de la última actualización se indicará al inicio del documento.
 10. Contacto
 Si tienes preguntas relacionadas con esta Política de Privacidad o con la aplicación, puedes contactar al desarrollador mediante:
+
 Correo electrónico: roberstsanchez@gmail.com
 GitHub: https://github.com/roberstsanchez7
