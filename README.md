@@ -29,7 +29,7 @@ La información procesada se utiliza exclusivamente para:
 •Guardar configuraciones y preferencias locales.
 •Mejorar la estabilidad, compatibilidad y rendimiento de la aplicación.
 
-3.  ALMACENAMIENTO DE DATOS:.
+3. ALMACENAMIENTO DE DATOS:.
     
 Las configuraciones y listas agregadas por el usuario se almacenan localmente en su dispositivo.
 IPTV Modular no opera servidores propios para almacenar listas IPTV, credenciales o contenido multimedia de los usuarios.
