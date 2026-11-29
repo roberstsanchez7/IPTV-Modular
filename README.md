@@ -10,7 +10,7 @@ política de privacidad – IPTV Modular
    
 IPTV Modular ("la Aplicación") es un reproductor IPTV que permite a los usuarios cargar y reproducir listas IPTV proporcionadas por ellos mismos. Esta Política de Privacidad describe cómo se maneja la información dentro de la aplicación.
 
-4. INFORMACIÓN QUE RECOPILAMOS:.
+2. INFORMACIÓN QUE RECOPILAMOS:.
    
 IPTV Modular no solicita ni recopila directamente información personal identificable como:
 •Nombre completo
@@ -22,41 +22,41 @@ La aplicación puede procesar únicamente la información necesaria para su func
 •Preferencias de configuración (idioma, tema visual y opciones de reproducción).
 •Información técnica limitada del dispositivo necesaria para garantizar la estabilidad y compatibilidad de la aplicación.
 
-7. USO DE LA INFORMACIÓN:.
+2. USO DE LA INFORMACIÓN:.
    
 La información procesada se utiliza exclusivamente para:
 •Reproducir contenido IPTV proporcionado por el usuario.
 •Guardar configuraciones y preferencias locales.
 •Mejorar la estabilidad, compatibilidad y rendimiento de la aplicación.
 
-10. ALMACENAMIENTO DE DATOS:.
+3. ALMACENAMIENTO DE DATOS:.
     
 Las configuraciones y listas agregadas por el usuario se almacenan localmente en su dispositivo.
 IPTV Modular no opera servidores propios para almacenar listas IPTV, credenciales o contenido multimedia de los usuarios.
 
-13. SERVICIOS DE TERCEROS.
+4. SERVICIOS DE TERCEROS.
     
 La aplicación puede utilizar servicios proporcionados por Google Play u otros componentes necesarios para la distribución, facturación o funcionamiento de la aplicación.
 Estos servicios se rigen por sus propias políticas de privacidad.
 
-16. CONTENIDO DE TERCEROS:.
+5. CONTENIDO DE TERCEROS:.
     
 IPTV Modular es únicamente un reproductor multimedia.
 La aplicación no proporciona, aloja, distribuye ni controla canales, transmisiones o contenido audiovisual. El usuario es el único responsable del contenido que agregue y reproduzca mediante la aplicación.
 
-19. SEGURIDAD:.
+6. SEGURIDAD:.
     
 Se implementan medidas razonables para proteger la información almacenada localmente en el dispositivo. Sin embargo, ningún método de almacenamiento o transmisión electrónica puede garantizar una seguridad absoluta.
 
-22. MENORES DE EDAD:.
+7. MENORES DE EDAD:.
     
 IPTV Modular no está dirigida a menores de 13 años y no recopila intencionalmente información personal de menores.
 
-25. CAMBIOS DE EN ESTA POLÍTICA:.
+8. CAMBIOS DE EN ESTA POLÍTICA:.
     
 Esta Política de Privacidad puede actualizarse periódicamente para reflejar cambios legales, técnicos o funcionales. La fecha de la última actualización se indicará al inicio del documento.
 
-28. CONTATO
+9. CONTATO
 Si tienes preguntas relacionadas con esta Política de Privacidad o con la aplicación, puedes contactar al desarrollador mediante:
 
 Correo electrónico: roberstsanchez@gmail.com
