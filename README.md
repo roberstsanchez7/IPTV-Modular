@@ -4,7 +4,7 @@
 https://roberstsanchez7.github.io/IPTV-Modular/
 mejorada
 política de privacidad – IPTV Modular
-Última actualización: 28 de Diciembre de 2026.
+Última actualización: 05 de Diciembre de 2026. 
 
 1. INTRODUCCIÓN:.
    
